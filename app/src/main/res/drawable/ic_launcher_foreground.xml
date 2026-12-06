@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outline -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M54,24 L76,32 L76,53 C76,68 66.5,79.5 54,84 C41.5,79.5 32,68 32,53 L32,32 Z" />
+    <!-- Inner dark shield -->
+    <path
+        android:fillColor="#0F1322"
+        android:pathData="M54,29 L71,35.5 L71,52.5 C71,64.5 63.5,74 54,78 C44.5,74 37,64.5 37,52.5 L37,35.5 Z" />
+    <!-- Lock / Focus bolt -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,40 C49.5,40 46,43.5 46,48 L46,51 L44,51 C42.9,51 42,51.9 42,53 L42,65 C42,66.1 42.9,67 44,67 L64,67 C65.1,67 66,66.1 66,65 L66,53 C66,51.9 65.1,51 64,51 L62,51 L62,48 C62,43.5 58.5,40 54,40 Z M50,48 C50,45.8 51.8,44 54,44 C56.2,44 58,45.8 58,48 L58,51 L50,51 Z" />
+    <!-- Slash accent -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M52.5,55.5 L55.5,55.5 L55.5,62.5 L52.5,62.5 Z" />
+</vector>

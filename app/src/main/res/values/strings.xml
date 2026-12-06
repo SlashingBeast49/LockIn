@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lock In – No Brain Rot</string>
+    <string name="app_tagline">Less scrolling. More solving. More living.</string>
+    <string name="accessibility_service_label">Lock In – Short-Form Blocker</string>
+    <string name="accessibility_service_summary">Detects and blocks YouTube Shorts, Instagram Reels, and Facebook Reels while keeping regular videos, lectures, posts, and messages accessible.</string>
+    <string name="accessibility_service_description">Lock In – No Brain Rot uses Android Accessibility exclusively inside YouTube, Instagram, and Facebook to detect short-form video players and Shorts/Reels shelves so they can be blocked or hidden. Regular videos, educational lectures, posts, and messages remain accessible. No passwords, messages, keystrokes, or personal data are ever read, stored, or transmitted.</string>
+</resources>
